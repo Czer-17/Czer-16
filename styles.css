@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+section {
+    padding: 6rem 0;
+}
+
+section h2 {
+    margin-left: 2rem;
+}
+
+.headerc {
+    background-color: black;
+    padding: 1.5rem;
+}
+kkaka
